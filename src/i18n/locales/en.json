@@ -193,6 +193,8 @@
     "mission_desc": "To deliver innovative and durable valve systems tailored to industrial needs, combining French engineering excellence, quality assurance, and customer-focused technical support for sustainable industrial operations.",
     "products_title": "Main Products",
     "sectors_title": "Industrial Sectors",
+    "catalogue_title": "Catalogues",
+    "catalogue_desc": "Explore our partner comprehensive catalogues showcasing the latest products and solutions tailored for your industry needs.",
     "sectors": [
       {
         "title": "Oil & Gas",
@@ -237,6 +239,8 @@
     "mission_desc": "To connect industries with trusted global suppliers, ensuring the delivery of certified equipment and technologies that enhance operational efficiency, reliability, and sustainability across the energy and industrial sectors.",
     "products_title": "Core Services",
     "services_title": "Main Services",
+    "catalogue_title": "Catalogues",
+    "catalogue_desc": "Browse our strategic partner’s catalogue for deeper insights into the services they provide.",
     "services": [
       {
         "title": "Industrial Equipment Brokerage",

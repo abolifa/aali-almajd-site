@@ -193,6 +193,8 @@
     "mission_desc": "Fournir des systèmes de vannes innovants et durables adaptés aux besoins industriels, combinant l’excellence de l’ingénierie française, l’assurance qualité et un support technique orienté client pour une exploitation industrielle durable.",
     "products_title": "Produits principaux",
     "sectors_title": "Secteurs industriels",
+    "catalogue_title": "Catalogues",
+    "catalogue_desc": "Découvrez les catalogues complets de nos partenaires présentant les derniers produits et solutions adaptés aux besoins de votre secteur.",
     "sectors": [
       {
         "title": "Pétrole et gaz",
@@ -227,6 +229,9 @@
     "mission_desc": "Relier les industries à des fournisseurs mondiaux de confiance afin de garantir la fourniture d’équipements et de technologies certifiés qui améliorent l’efficacité opérationnelle, la fiabilité et la durabilité dans les secteurs de l’énergie et de l’industrie.",
     "products_title": "Services principaux",
     "services_title": "Services principaux",
+    "catalogue_title": "Catalogues",
+    "catalogue_desc": "Parcourez le catalogue de notre partenaire stratégique pour une compréhension plus approfondie des services qu’il propose.",
+
     "services": [
       {
         "title": "Courtage en équipements industriels",

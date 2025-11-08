@@ -1,7 +1,8 @@
 "use client";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { FaFilePdf } from "react-icons/fa";
 
 const Cheikhrouhou = () => {
   const { t } = useTranslation();
@@ -96,6 +97,32 @@ const Cheikhrouhou = () => {
           </div>
         </div>
 
+        {/* Catalogs Section */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="bg-muted/10 p-8 rounded-2xl border border-border shadow-sm"
+        >
+          <h2 className="text-2xl font-semibold mb-4 text-[#125367]">
+            {t("cib.catalogue_title")}
+          </h2>
+          <p className="text-muted-foreground leading-relaxed">
+            {t("cib.catalogue_desc")}
+          </p>
+          <div className="flex flex-col items-start gap-2 mt-5">
+            <Link
+              to="/catalogs/cib-catalog.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-[#125367] hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span> CIB-Catalogue.pdf</span>
+            </Link>
+          </div>
+        </motion.div>
         {/* Footer / CTA */}
         <div className="text-center mt-16">
           <button

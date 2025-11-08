@@ -1,7 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import { FaFilePdf } from "react-icons/fa";
+import { Link, useNavigate } from "react-router-dom";
 
 const STRACAU = () => {
   const { t } = useTranslation();
@@ -155,6 +156,60 @@ const STRACAU = () => {
             ))}
           </div>
         </div>
+
+        {/* Catalogs Section */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="bg-muted/10 p-8 rounded-2xl border border-border shadow-sm"
+        >
+          <h2 className="text-2xl font-semibold mb-4">
+            {t("stracau.catalogue_title")}
+          </h2>
+          <p className="text-muted-foreground leading-relaxed">
+            {t("stracau.catalogue_desc")}
+          </p>
+          <div className="flex flex-col items-start gap-2 mt-5">
+            <Link
+              to="/catalogs/stracau-1.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>STRACAU Industrial Valves.pdf</span>
+            </Link>
+            <Link
+              to="/catalogs/stracau-2.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>STRACAU Batiment / HVAC Construction.pdf</span>
+            </Link>
+            <Link
+              to="/catalogs/stracau-3.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>STRACAU Gamme Oil & Gaz Range.pdf</span>
+            </Link>
+            <Link
+              to="/catalogs/stracau-4.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>STRACAU Water Waste & Irrication Solutions.pdf</span>
+            </Link>
+          </div>
+        </motion.div>
 
         {/* CTA */}
         <div className="text-center mt-16">
