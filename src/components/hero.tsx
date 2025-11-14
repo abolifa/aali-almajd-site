@@ -68,7 +68,7 @@ const Hero = () => {
           <img
             src="/images/logo-white.png"
             alt="Logo"
-            className="mx-auto w-56 md:w-64 h-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.3)] mb-6"
+            className="mx-auto w-56 md:w-62 h-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.3)] mb-6"
           />
           <div className="flex flex-col md:flex-row justify-center items-center  gap-2 mt-6">
             {perks.map((p, index) => (

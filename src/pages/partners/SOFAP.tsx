@@ -1,7 +1,8 @@
 "use client";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { FaFilePdf } from "react-icons/fa";
 
 const SOFAP = () => {
   const { t } = useTranslation();
@@ -15,8 +16,38 @@ const SOFAP = () => {
     },
     {
       title: t("sofap.products.1.title"),
-      desc: "High-density mineral used as a weighting agent in oil and gas drilling fluids, ensuring wellbore stability and pressure control.",
+      desc: t("sofap.products.1.desc"),
       image: "/sofap/2.png",
+    },
+    {
+      title: t("sofap.products.2.title"),
+      desc: t("sofap.products.2.desc"),
+      image: "/sofap/3.png",
+    },
+    {
+      title: t("sofap.products.3.title"),
+      desc: t("sofap.products.3.desc"),
+      image: "/sofap/4.png",
+    },
+    {
+      title: t("sofap.products.4.title"),
+      desc: t("sofap.products.4.desc"),
+      image: "/sofap/5.png",
+    },
+    {
+      title: t("sofap.products.5.title"),
+      desc: t("sofap.products.5.desc"),
+      image: "/sofap/6.png",
+    },
+    {
+      title: t("sofap.products.6.title"),
+      desc: t("sofap.products.6.desc"),
+      image: "/sofap/7.png",
+    },
+    {
+      title: t("sofap.products.7.title"),
+      desc: t("sofap.products.7.desc"),
+      image: "/sofap/8.png",
     },
   ];
 
@@ -72,7 +103,7 @@ const SOFAP = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: i * 0.1 }}
-                className="rounded-2xl border border-border p-6 hover:shadow-lg hover:-translate-y-1 transition bg-card/50 backdrop-blur-sm"
+                className="rounded-2xl border border-border p-6 bg-card/50 backdrop-blur-sm"
               >
                 <img
                   src={p.image}
@@ -80,11 +111,47 @@ const SOFAP = () => {
                   className="w-full h-72 object-cover rounded-lg mb-4"
                 />
                 <h3 className="text-lg font-semibold mb-2">{p.title}</h3>
-                <p className="text-sm text-muted-foreground">{p.desc}</p>
+                <p className="text-xs text-muted-foreground">{p.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
+
+        {/* Catalogs Section */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="bg-muted/10 p-8 rounded-2xl border border-border shadow-sm"
+        >
+          <h2 className="text-2xl font-semibold mb-4">
+            {t("stracau.catalogue_title")}
+          </h2>
+          <p className="text-muted-foreground leading-relaxed">
+            {t("stracau.catalogue_desc")}
+          </p>
+          <div className="flex flex-col items-start gap-2 mt-5">
+            <Link
+              to="/catalogs/sofap-1.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>PROCHURE_SOFAP.pdf</span>
+            </Link>
+            <Link
+              to="/catalogs/sofap-2.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
+            >
+              <FaFilePdf />
+              <span>SOFAP_PRODUCTS.pdf</span>
+            </Link>
+          </div>
+        </motion.div>
 
         {/* Footer / CTA */}
         <div className="text-center mt-16">

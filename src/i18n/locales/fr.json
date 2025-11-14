@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Société Holding Aali Al-Majid pour les Services Pétroliers"
+    "brand": "Société Aali Al-Majid pour les Services Pétroliers"
   },
 
   "nav": {
@@ -34,7 +34,7 @@
 
   "about": {
     "title": "À propos de nous",
-    "p1": "La société holding Aali Al-Majid pour les services pétroliers regroupe des entreprises spécialisées opérant dans les services pétroliers et gaziers, les solutions chimiques, la fourniture industrielle et la médiation internationale.",
+    "p1": "La société Aali Al-Majid pour les services pétroliers regroupe des entreprises spécialisées opérant dans les services pétroliers et gaziers, les solutions chimiques, la fourniture industrielle et la médiation internationale.",
     "p2": "Nous construisons un écosystème industriel intégré offrant des solutions complètes qui soutiennent le développement énergétique et industriel de la région.",
     "p3": "Des matières premières aux produits chimiques techniques et équipements industriels, notre groupe assure un soutien complet — du concept à la mise en œuvre — selon les normes internationales."
   },
@@ -97,7 +97,7 @@
     "address": "Misurata, Libye",
     "phone": "+218 91 200 8004",
     "phone2": "+218 91 311 9741",
-    "email": "info@aalialmajdholding.com.ly",
+    "email": "info@aalialmajd.com.ly",
     "map_title": "Emplacement de l’entreprise",
     "form": {
       "name": "Nom complet",
@@ -112,7 +112,7 @@
   },
 
   "footer": {
-    "description": "Société Holding Aali Al-Majid pour les Services Pétroliers",
+    "description": "Société Aali Al-Majid pour les Services Pétroliers",
     "quick_links": "Liens rapides",
     "links": {
       "about": "@nav.about",
@@ -124,13 +124,13 @@
     "address": "Misurata, Libye",
     "phone": "+218 91 200 8004",
     "phone2": "+218 91 311 9741",
-    "email": "info@aalialmajdholding.com.ly",
+    "email": "info@aalialmajd.com.ly",
     "subscribe_title": "Abonnez-vous à notre newsletter",
     "subscribe_desc": "Soyez le premier informé de nos produits et mises à jour.",
     "subscribe_placeholder": "Entrez votre e-mail",
     "subscribe_button": "@buttons.subscribe",
     "subscribed": "Adresse {{email}} abonnée avec succès !",
-    "copyright": "Société Holding Aali Al-Majid pour les Services Pétroliers — Tous droits réservés."
+    "copyright": "Société Aali Al-Majid pour les Services Pétroliers — Tous droits réservés."
   },
 
   "errors": {
@@ -147,41 +147,69 @@
     "products": [
       {
         "title": "Bicarbonate de sodium",
-        "desc": "Composé alcalin polyvalent utilisé dans les fluides de forage, le contrôle du pH et le traitement des gaz — garantissant la stabilité du système et la prévention de la corrosion."
+        "desc": "Additif alcalin de haute qualité utilisé pour le contrôle du pH, le traitement des gaz et la stabilisation des fluides de forage."
+      },
+      {
+        "title": "Soude caustique (perles 99%)",
+        "desc": "Agent alcalin puissant utilisé pour ajuster le pH des boues de forage, le détartrage et les procédés chimiques."
       },
       {
         "title": "Soude (carbonate de sodium)",
-        "desc": "Carbonate de sodium de haute pureté utilisé pour l’adoucissement de l’eau, le conditionnement des boues de forage et divers procédés chimiques."
+        "desc": "Carbonate de sodium utilisé pour adoucir l’eau, contrôler le pH et améliorer la performance des boues de forage."
       },
       {
         "title": "Dencell CMC HV",
-        "desc": "Carboxyméthylcellulose à haute viscosité utilisée comme modificateur de rhéologie et réducteur de perte de fluide dans les formulations de forage et industrielles à base d’eau."
+        "desc": "Carboxyméthylcellulose à haute viscosité utilisée comme modificateur de rhéologie et réducteur de perte de fluide."
       },
       {
         "title": "Chlorure de calcium 94 %",
-        "desc": "Qualité anhydre utilisée pour le contrôle de l’humidité, les fluides de forage et les applications de déshydratation — garantissant des performances fiables à haute température."
+        "desc": "Qualité anhydre utilisée pour le contrôle de l'humidité et la stabilisation des saumures dans les applications de forage."
       },
       {
         "title": "Chlorure de calcium 96 %",
-        "desc": "Chlorure de calcium de haute pureté destiné aux applications pétrolières, industrielles et de dégivrage, offrant une excellente stabilité de la saumure et une efficacité d’hydratation."
+        "desc": "Chlorure de calcium de haute pureté offrant une meilleure hydratation et une stabilité accrue des saumures."
       }
     ]
   },
 
   "sofap": {
     "title": "Société SOFAP",
-    "description": "SOFAP est un producteur tunisien de premier plan de minéraux industriels et de poudres de roches tels que la baryte, la bentonite et le carbonate de calcium. Forte de plusieurs décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, de la construction, des peintures et des plastiques — garantissant fiabilité, précision et conformité aux normes internationales.",
+    "description": "SOFAP est un producteur tunisien de premier plan de minéraux industriels et de poudres de roches tels que la baryte, la bentonite et le carbonate de calcium. Forte de plusieurs décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, de la construction, des peintures et des plastiques — garantissant fiabilité, précision et conformité aux normes internationales. SOFAP est un producteur tunisien de premier plan des charges minérales naturelles en poudre telle que le carbonate de calcium, le blanc de craie et talc ainsi que de charges de boues telles que la baryte, la bentonite. Forte de plus que 4 décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, du bâtiment et matériaux de construction, des peintures et des plastiques, câbleries, verreries… Garantissant qualité, fiabilité, précision et conformité aux normes internationales, la société exporte ses produits vers plus qu’une trentaine de destinations dans le monde.",
     "mission_title": "Vision et objectif",
-    "mission_desc": "Renforcer les chaînes de valeur industrielles régionales en fournissant des minéraux avancés qui améliorent la performance du forage, la qualité de fabrication et soutiennent une croissance durable dans les secteurs de l’énergie, de la construction et des matériaux.",
+    "mission_desc": "Renforcer les chaînes de valeur industrielles en fournissant des solutions avancées et innovantes qui améliorent la performance, la qualité et le coût des produits pour soutenir une croissance durable dans les secteurs d’activité de nos clients.",
     "products_title": "Produits minéraux clés",
     "products": [
       {
         "title": "Bentonite",
-        "desc": "Argile naturelle dotée de propriétés exceptionnelles de gonflement et de viscosité, idéale pour les boues de forage, le génie civil et les applications d’étanchéité."
+        "desc": "Argile naturelle dotée de propriétés exceptionnelles de gonflement et de viscosité, idéale pour les boues de forage et l’étanchéité."
       },
       {
         "title": "Baryte (Barite)",
-        "desc": "Minéral à haute densité utilisé comme agent de lestage dans les fluides de forage pétroliers et gaziers, assurant la stabilité du puits et le contrôle de la pression."
+        "desc": "Minéral à haute densité utilisé comme agent de lestage dans les fluides de forage pour stabiliser le puits et contrôler la pression."
+      },
+      {
+        "title": "Carbonate de Calcium Calcaire (1500 KG)",
+        "desc": "Carbonate de calcium calcaire de haute pureté utilisé dans les boues de forage, la construction et les applications industrielles."
+      },
+      {
+        "title": "Carbonate de Calcium Marbre – SafeCarbs (1000 KG)",
+        "desc": "Carbonate de calcium issu du marbre, très pur et très blanc, adapté au forage, aux peintures et aux plastiques."
+      },
+      {
+        "title": "Carbonate de Calcium Calcaire (25 KG)",
+        "desc": "Carbonate de calcium fin utilisé pour les boues de forage, les matériaux de construction et divers usages industriels."
+      },
+      {
+        "title": "Carbonate de Calcium Marbre – SafeCarbs (25 KG)",
+        "desc": "Carbonate de calcium marbre de haute qualité, idéal pour les plastiques, revêtements et applications industrielles précises."
+      },
+      {
+        "title": "Coques de Noix (Nut Plug) – 500 KG",
+        "desc": "Matériau naturel anti-pertes pour les opérations de forage, fabriqué à partir de coques de noix broyées."
+      },
+      {
+        "title": "Coques de Noix (Nut Plug) – 700 KG",
+        "desc": "Coques de noix de qualité supérieure utilisées comme LCM pour réduire les pertes de fluide et stabiliser le puits."
       }
     ]
   },

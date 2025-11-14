@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Aali Al-Majid Oil Services Holding Co."
+    "brand": "Aali Al-Majid Oil Services Co."
   },
 
   "nav": {
@@ -34,7 +34,7 @@
 
   "about": {
     "title": "About Us",
-    "p1": "Aali Al-Majid Oil Services Holding Company unifies specialized companies operating across oil & gas services, chemical solutions, industrial supply, and international brokerage.",
+    "p1": "Aali Al-Majid Oil Services Company unifies specialized companies operating across oil & gas services, chemical solutions, industrial supply, and international brokerage.",
     "p2": "We build an integrated industrial ecosystem delivering comprehensive solutions that support energy and industrial development in the region.",
     "p3": "From raw materials to technical chemicals and industrial equipment, our group provides end-to-end support — from concept to execution — at global standards."
   },
@@ -97,7 +97,7 @@
     "address": "Misurata, Libya",
     "phone": "+218 91 200 8004",
     "phone2": "+218 91 311 9741",
-    "email": "info@aalialmajdholding.com.ly",
+    "email": "info@aalialmajd.com.ly",
     "map_title": "Company Location",
     "form": {
       "name": "Full Name",
@@ -112,7 +112,7 @@
   },
 
   "footer": {
-    "description": "Aali Al-Majid Oil Services Holding Co.",
+    "description": "Aali Al-Majid Oil Services Co.",
     "quick_links": "Quick Links",
     "links": {
       "about": "@nav.about",
@@ -124,13 +124,13 @@
     "address": "Misurata, Libya",
     "phone": "+218 91 200 8004",
     "phone2": "+218 91 311 9741",
-    "email": "info@aalialmajdholding.com.ly",
+    "email": "info@aalialmajd.com.ly",
     "subscribe_title": "Subscribe to our Newsletter",
     "subscribe_desc": "Be the first to know about our products and updates.",
     "subscribe_placeholder": "Enter your email",
     "subscribe_button": "@buttons.subscribe",
     "subscribed": "Email {{email}} subscribed successfully!",
-    "copyright": "Aali Al-Majid Oil Services Holding Co. — All Rights Reserved."
+    "copyright": "Aali Al-Majid Oil Services Co. — All Rights Reserved."
   },
 
   "errors": {
@@ -147,32 +147,36 @@
     "products": [
       {
         "title": "Sodium Bicarbonate",
-        "desc": "Versatile alkaline compound used in drilling fluids, pH control, and gas treatment — ensuring system stability and corrosion prevention."
+        "desc": "High-quality alkaline additive used for pH control, gas treatment, and stabilizing drilling fluids."
+      },
+      {
+        "title": "Caustic Soda (Pearls 99%)",
+        "desc": "Strong alkaline agent used for mud pH adjustment, descaling, and chemical processing in drilling operations."
       },
       {
         "title": "Soda Ash",
-        "desc": "High-purity sodium carbonate employed in water softening, drilling mud conditioning, and various chemical manufacturing processes."
+        "desc": "Sodium carbonate used to reduce water hardness, control pH, and enhance drilling mud performance."
       },
       {
         "title": "Dencell CMC HV",
-        "desc": "High-viscosity Carboxymethyl Cellulose used as a rheology modifier and fluid-loss reducer in water-based drilling and industrial formulations."
+        "desc": "High-viscosity Carboxymethyl Cellulose functioning as a thickener and fluid-loss reducer in drilling fluids."
       },
       {
         "title": "Calcium Chloride 94%",
-        "desc": "Anhydrous grade used for moisture control, drilling fluids, and desiccant applications — ensuring reliable performance under high temperatures."
+        "desc": "Effective moisture absorber and brine stabilizer for drilling fluids and industrial applications."
       },
       {
         "title": "Calcium Chloride 96%",
-        "desc": "High-purity calcium chloride for oilfield, industrial, and de-icing applications, offering superior brine stability and hydration efficiency."
+        "desc": "High-purity calcium chloride offering improved hydration, brine density, and performance in harsh conditions."
       }
     ]
   },
 
   "sofap": {
     "title": "SOFAP Company",
-    "description": "SOFAP Company is a leading Tunisian producer of industrial minerals and rock powders such as barite, bentonite, and calcium carbonate. With decades of experience, SOFAP provides high-quality raw materials for the oil & gas, construction, paint, and plastics industries — ensuring reliability, precision grading, and compliance with international standards.",
+    "description": "SOFAP is a Tunisian leading producer of natural mineral fillers in powder form, such as calcium carbonate, chalk and talc, as well as the drilling muds such as barite and bentonite. With more than four decades of experience, SOFAP supplies high-quality raw materials for the oil and gas, building materials, paints and plastics, PVC and glass industries... Ensuring quality, reliability, precision and compliance to the international standards, the company exports its products to more than 30 destinations worldwide.",
     "mission_title": "Vision & Purpose",
-    "mission_desc": "To strengthen regional industrial value-chains by supplying advanced mineral inputs that enhance drilling performance, improve manufacturing quality, and support sustainable growth across energy, construction, and materials-processing sectors.",
+    "mission_desc": "Strengthening industrial value chains by providing advanced and innovative solutions to improve the performance, quality and cost of the products of our customers to support their sustainable growth.",
     "products_title": "Key Mineral Products",
     "products": [
       {
@@ -182,6 +186,30 @@
       {
         "title": "Barite (Baryte)",
         "desc": "High-density mineral used as a weighting agent in oil and gas drilling fluids, ensuring wellbore stability and pressure control."
+      },
+      {
+        "title": "Limestone Calcium Carbonate (1500 KG)",
+        "desc": "High-purity limestone calcium carbonate for drilling fluids, construction, and industrial applications."
+      },
+      {
+        "title": "Marble Calcium Carbonate – SafeCarbs (1000 KG)",
+        "desc": "Premium marble-based calcium carbonate with high brightness for drilling, coatings, and plastics."
+      },
+      {
+        "title": "Limestone Calcium Carbonate (25 KG)",
+        "desc": "Fine limestone calcium carbonate for drilling mud and general industrial use."
+      },
+      {
+        "title": "Marble Calcium Carbonate – SafeCarbs (25 KG)",
+        "desc": "High-quality marble calcium carbonate ideal for plastics, paints, and precise industrial dosing."
+      },
+      {
+        "title": "Walnut Shell (Nut Plug) – 500 KG",
+        "desc": "Natural walnut shell material used as an effective loss-circulation agent in drilling operations."
+      },
+      {
+        "title": "Walnut Shell (Nut Plug) – 700 KG",
+        "desc": "Premium walnut shell LCM to reduce fluid loss and improve wellbore stability during drilling."
       }
     ]
   },

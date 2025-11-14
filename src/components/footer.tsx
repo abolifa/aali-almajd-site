@@ -33,9 +33,9 @@ const Footer = () => {
           className="flex flex-col"
         >
           <img
-            src="/images/logo-white.png"
+            src="/images/logo-icon.png"
             alt="Logo"
-            className="w-40 h-auto mb-2"
+            className="w-32 h-auto mb-2"
           />
           {/* <div className="flex gap-3 mt-5">
             <a
@@ -124,7 +124,7 @@ const Footer = () => {
             <li className="flex items-center gap-3">
               <FaEnvelope className="text-orange-500" />
               <a
-                href="mailto:info@aalialmajdholding.com.ly"
+                href="mailto:info@aalialmajd.com.ly"
                 className="hover:text-orange-500"
               >
                 {t("footer.email")}

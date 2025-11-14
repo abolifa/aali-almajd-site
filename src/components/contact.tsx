@@ -25,14 +25,11 @@ const Contact = () => {
     setLoading(true);
     setError(false);
     try {
-      const res = await fetch(
-        "https://aalialmajdholding.com.ly/contact-mail.php",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/x-www-form-urlencoded" },
-          body: new URLSearchParams(formData as any).toString(),
-        }
-      );
+      const res = await fetch("https://aalialmajd.com.ly/contact-mail.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(formData as any).toString(),
+      });
       if (res.ok) {
         setSent(true);
         setFormData({
@@ -180,7 +177,7 @@ const Contact = () => {
               <div className="flex items-center gap-2">
                 <Mail className="w-5 h-5 text-orange-500" />
                 <a
-                  href="mailto:info@aalialmajdholding.com.ly"
+                  href="mailto:info@aalialmajd.com.ly"
                   className="text-muted-foreground underline underline-offset-2 hover:text-orange-500"
                 >
                   {t("contact.email")}
