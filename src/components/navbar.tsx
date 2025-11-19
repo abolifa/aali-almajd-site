@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { LanguageToggle } from "./language-switcher";
 import { ModeToggle } from "./mode-toggle";
-import { Menu, X } from "lucide-react";
+import { Linkedin, Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 import { useTheme } from "@/providers/app-provider";
+import { buttonVariants } from "./ui/button";
 
 const Navbar = () => {
   const { t } = useTranslation();
@@ -108,6 +109,14 @@ const Navbar = () => {
         </nav>
 
         <div className="flex items-center gap-3">
+          <a
+            href="https://www.linkedin.com/in/aalialmajd"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(buttonVariants({ variant: "outline" }))}
+          >
+            <Linkedin />
+          </a>
           <ModeToggle />
           <LanguageToggle />
           <button

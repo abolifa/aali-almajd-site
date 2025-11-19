@@ -174,7 +174,7 @@
 
   "sofap": {
     "title": "Société SOFAP",
-    "description": "SOFAP est un producteur tunisien de premier plan de minéraux industriels et de poudres de roches tels que la baryte, la bentonite et le carbonate de calcium. Forte de plusieurs décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, de la construction, des peintures et des plastiques — garantissant fiabilité, précision et conformité aux normes internationales. SOFAP est un producteur tunisien de premier plan des charges minérales naturelles en poudre telle que le carbonate de calcium, le blanc de craie et talc ainsi que de charges de boues telles que la baryte, la bentonite. Forte de plus que 4 décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, du bâtiment et matériaux de construction, des peintures et des plastiques, câbleries, verreries… Garantissant qualité, fiabilité, précision et conformité aux normes internationales, la société exporte ses produits vers plus qu’une trentaine de destinations dans le monde.",
+    "description": "SOFAP est un producteur tunisien de premier plan de minéraux industriels et de poudres de roches tels que la baryte, la bentonite et le carbonate de calcium. Forte de plusieurs décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, de la construction, des peintures et des plastiques — garantissant fiabilité, précision et conformité aux normes internationales. SOFAP est également un producteur tunisien de premier plan de charges minérales naturelles en poudre telles que le carbonate de calcium, le blanc de craie et le talc, ainsi que de charges de boues telles que la baryte et la bentonite. Forte de plus de quatre décennies d’expérience, SOFAP fournit des matières premières de haute qualité pour les secteurs du pétrole et du gaz, du bâtiment et des matériaux de construction, des peintures et des plastiques, des câbleries et des verreries… Garantissant qualité, fiabilité, précision et conformité aux normes internationales, la société exporte ses produits vers plus d’une trentaine de destinations dans le monde.",
     "mission_title": "Vision et objectif",
     "mission_desc": "Renforcer les chaînes de valeur industrielles en fournissant des solutions avancées et innovantes qui améliorent la performance, la qualité et le coût des produits pour soutenir une croissance durable dans les secteurs d’activité de nos clients.",
     "products_title": "Produits minéraux clés",
@@ -259,7 +259,6 @@
     "services_title": "Services principaux",
     "catalogue_title": "Catalogues",
     "catalogue_desc": "Parcourez le catalogue de notre partenaire stratégique pour une compréhension plus approfondie des services qu’il propose.",
-
     "services": [
       {
         "title": "Courtage en équipements industriels",

@@ -174,7 +174,7 @@
 
   "sofap": {
     "title": "SOFAP Company",
-    "description": "SOFAP is a Tunisian leading producer of natural mineral fillers in powder form, such as calcium carbonate, chalk and talc, as well as the drilling muds such as barite and bentonite. With more than four decades of experience, SOFAP supplies high-quality raw materials for the oil and gas, building materials, paints and plastics, PVC and glass industries... Ensuring quality, reliability, precision and compliance to the international standards, the company exports its products to more than 30 destinations worldwide.",
+    "description": "SOFAP is a leading Tunisian producer of natural mineral fillers in powder form, such as calcium carbonate, chalk and talc, as well as drilling mud materials such as barite and bentonite. With more than four decades of experience, SOFAP supplies high-quality raw materials for the oil and gas, building materials, paints and plastics, PVC and glass industries, ensuring quality, reliability, precision and compliance with international standards. The company exports its products to more than 30 destinations worldwide.",
     "mission_title": "Vision & Purpose",
     "mission_desc": "Strengthening industrial value chains by providing advanced and innovative solutions to improve the performance, quality and cost of the products of our customers to support their sustainable growth.",
     "products_title": "Key Mineral Products",
@@ -242,21 +242,11 @@
       }
     ],
     "products": [
-      {
-        "title": "Ball Valves"
-      },
-      {
-        "title": "Gate Valves"
-      },
-      {
-        "title": "Flanged Valves"
-      },
-      {
-        "title": "Globe & Check Valves"
-      },
-      {
-        "title": "Butterfly Valves"
-      }
+      { "title": "Ball Valves" },
+      { "title": "Gate Valves" },
+      { "title": "Flanged Valves" },
+      { "title": "Globe & Check Valves" },
+      { "title": "Butterfly Valves" }
     ]
   },
 

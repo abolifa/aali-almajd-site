@@ -24,15 +24,10 @@ export function LanguageToggle() {
     localStorage.setItem("i18nextLng", lang);
   };
 
-  const toggleLanguage = () => {
-    const nextLang = i18n.language === "ar" ? "en" : "ar";
-    changeLanguage(nextLang);
-  };
-
   return (
-    <DropdownMenu>
+    <DropdownMenu modal={false}>
       <DropdownMenuTrigger asChild>
-        <Button variant="outline" size="icon" onClick={toggleLanguage}>
+        <Button variant="outline" size="icon">
           <Globe className="h-[1.2rem] w-[1.2rem]" />
           <span className="sr-only">Toggle Language</span>
         </Button>
