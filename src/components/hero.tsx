@@ -1,9 +1,9 @@
 import { motion, AnimatePresence } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useMemo } from "react";
 import { useTranslation } from "react-i18next";
 
 const mediaSequence = [
-  { type: "image", src: "/images/1.jpg", duration: 10 },
+  { type: "image", src: "/images/1.webp", duration: 10 },
   { type: "video", src: "/videos/1.mp4", duration: 10 },
   { type: "video", src: "/videos/2.mp4", duration: 10 },
 ];
@@ -19,15 +19,30 @@ const Hero = () => {
   const { t } = useTranslation();
   const [index, setIndex] = useState(0);
 
+  // Detect TV browsers
+  const isTV = useMemo(() => {
+    if (typeof navigator === "undefined") return false;
+    return /webos|tizen|smarttv|samsung|lg/i.test(navigator.userAgent);
+  }, []);
+
+  // Sequence timer
   useEffect(() => {
-    const timer = setTimeout(
-      () => setIndex((p) => (p + 1) % mediaSequence.length),
-      mediaSequence[index].duration * 1000
-    );
+    const timer = setTimeout(() => {
+      setIndex((prev) => (prev + 1) % mediaSequence.length);
+    }, mediaSequence[index].duration * 1000);
+
     return () => clearTimeout(timer);
   }, [index]);
 
   const current = mediaSequence[index];
+
+  // Fade-only for all TVs (safe)
+  const fadeOnly = {
+    initial: { opacity: 0 },
+    animate: { opacity: 1 },
+    exit: { opacity: 0 },
+    transition: { duration: isTV ? 0 : 1.2 },
+  };
 
   return (
     <section
@@ -40,47 +55,47 @@ const Hero = () => {
             key={current.src}
             className="absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: `url(${current.src})` }}
-            initial={{ opacity: 0, scale: 1.05 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 1.05 }}
-            transition={{ duration: 2, ease: "easeInOut" }}
+            {...fadeOnly}
           />
         ) : (
           <motion.video
             key={current.src}
             className="absolute inset-0 w-full h-full object-cover"
             src={current.src}
-            autoPlay
             muted
             loop
+            autoPlay
             playsInline
-            initial={{ opacity: 0, scale: 1.1 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 1.05 }}
-            transition={{ duration: 2, ease: "easeInOut" }}
+            preload="auto"
+            disablePictureInPicture
+            {...fadeOnly}
           />
         )}
       </AnimatePresence>
 
+      {/* Overlay for readability */}
       <div className="absolute inset-0 bg-linear-to-b from-black/80 via-black/70 to-black/40" />
+
       <div className="relative z-10 w-full">
         <div className="container mx-auto px-6 text-center">
           <img
             src="/images/logo-white.png"
             alt="Logo"
-            className="mx-auto w-56 md:w-62 h-auto object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.3)] mb-6"
+            className="mx-auto w-48 md:w-56 h-auto object-contain drop-shadow-[0_0_12px_rgba(255,255,255,0.3)] mb-6"
+            loading="lazy"
           />
-          <div className="flex flex-col md:flex-row justify-center items-center  gap-2 mt-6">
-            {perks.map((p, index) => (
-              <>
-                <span key={p.title} className="text-white text-lg font-medium">
+
+          <div className="flex flex-col md:flex-row justify-center items-center gap-2 mt-6">
+            {perks.map((p, idx) => (
+              <div key={p.title} className="flex items-center gap-2">
+                <span className="text-white text-lg font-medium">
                   {t(p.title)}
                 </span>
 
-                {index < perks.length - 1 && (
+                {idx < perks.length - 1 && (
                   <span className="bg-orange-500 h-1.5 w-1.5 rounded-full hidden md:block"></span>
                 )}
-              </>
+              </div>
             ))}
           </div>
 
@@ -95,4 +110,5 @@ const Hero = () => {
     </section>
   );
 };
+
 export default Hero;

@@ -133,22 +133,13 @@ const SOFAP = () => {
           </p>
           <div className="flex flex-col items-start gap-2 mt-5">
             <Link
-              to="/catalogs/sofap-1.pdf"
+              to="/catalogs/sofap-03.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
             >
               <FaFilePdf />
               <span>PROCHURE_SOFAP.pdf</span>
-            </Link>
-            <Link
-              to="/catalogs/sofap-2.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
-            >
-              <FaFilePdf />
-              <span>SOFAP_PRODUCTS.pdf</span>
             </Link>
           </div>
         </motion.div>

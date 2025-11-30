@@ -45,7 +45,7 @@ const About = () => {
         >
           <div className="relative w-full max-w-md md:max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-border">
             <img
-              src="/images/4.jpeg"
+              src="/images/4.webp"
               alt="Operations"
               className="object-cover w-full h-full opacity-85"
             />

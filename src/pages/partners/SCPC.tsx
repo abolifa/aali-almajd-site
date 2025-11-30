@@ -118,13 +118,13 @@ const SCPC = () => {
           </p>
           <div className="flex flex-col items-start gap-2 mt-5">
             <Link
-              to="/catalogs/scpc-1.pdf"
+              to="/catalogs/scpc-03.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 underline text-gray-400 hover:text-[#e54400] transition"
             >
               <FaFilePdf />
-              <span>PROCHURE_SCPC.pdf</span>
+              <span>BROCHURE_SCPC.pdf</span>
             </Link>
           </div>
         </motion.div>
