@@ -277,5 +277,47 @@
         "desc": "Agit comme passerelle commerciale du groupe vers les partenaires européens et mondiaux dans le cadre de la collaboration avec European ADEX."
       }
     ]
+  },
+  "contract": {
+    "title": "Contrats de l’entreprise",
+    "subtitle": "Consultez les contrats officiels et certifiés de la société.",
+    "download": "Télécharger PDF",
+    "view_pdf": "Voir le PDF",
+    "contract_title": "Contrat officiel des services pétroliers"
+  },
+  "event": {
+    "benghazi": {
+      "badge": "Participation Internationale",
+      "title": "Salon International du Pétrole et du Gaz de Benghazi 2025",
+      "desc": "Notre participation dès le premier jour du Salon international du pétrole et du gaz de Benghazi, en Libye, nous a permis d’affirmer une présence remarquable aux côtés des entreprises internationales et de renforcer notre position dans le secteur pétrolier et gazier.",
+      "cta": "Voir les détails de la participation"
+    },
+    "page": {
+      "title": "Salon International du Pétrole et du Gaz de Benghazi 2025",
+      "subtitle": "Participation de la société Ali Al Majd à l’un des événements internationaux majeurs du secteur pétrolier et gazier en Libye",
+
+      "day1": {
+        "label": "Premier jour",
+        "title": "Un lancement remarquable et une présence internationale",
+        "desc": "Notre participation dès le premier jour du Salon international du pétrole et du gaz de Benghazi, en Libye, nous a permis d’afficher une présence distinguée aux côtés des entreprises internationales, renforçant ainsi la position de la société Ali Al Majd dans le secteur."
+      },
+
+      "day2": {
+        "label": "Deuxième jour",
+        "title": "Renforcement des partenariats et consolidation de la présence",
+        "desc": "Jour après jour, nous affirmons notre présence en Libye à travers nos entreprises internationales de renom, offrant une qualité de classe mondiale dans les matériaux industriels et les produits pétrochimiques, tout en visant la durabilité et le succès à long terme."
+      },
+
+      "day3": {
+        "label": "Troisième jour",
+        "title": "Réunions fructueuses et coopération internationale",
+        "desc": "La troisième journée de notre participation a été marquée par des réunions fructueuses avec plusieurs filiales de la Compagnie Nationale de Pétrole ainsi qu’avec des entreprises internationales, dans le but de renforcer la coopération et d’explorer de nouvelles opportunités de partenariat."
+      },
+
+      "award": {
+        "title": "Certificat d’excellence et distinction",
+        "desc": "Le parcours de la société Ali Al Majd a été couronné par l’obtention du Certificat d’excellence lors du Salon international du pétrole et du gaz tenu à Benghazi. Ce succès reflète notre persévérance et notre détermination à réussir. Nous remercions tous nos partenaires internationaux pour leur confiance et leur collaboration."
+      }
+    }
   }
 }

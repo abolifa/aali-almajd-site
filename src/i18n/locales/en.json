@@ -277,5 +277,47 @@
         "desc": "Acting as the group’s commercial bridge to European and global partners under the collaboration with European ADEX."
       }
     ]
+  },
+  "contract": {
+    "title": "Company Contracts",
+    "subtitle": "Browse the official, certified company contracts.",
+    "download": "Download PDF",
+    "view_pdf": "View PDF",
+    "contract_title": "Official Oil Services Contract"
+  },
+  "event": {
+    "benghazi": {
+      "badge": "International Participation",
+      "title": "Benghazi International Oil & Gas Exhibition 2025",
+      "desc": "Our participation from the first day of the Benghazi International Oil and Gas Exhibition in Libya enabled us to demonstrate a strong presence alongside international companies and reinforce our position in the oil and gas sector.",
+      "cta": "View Participation Details"
+    },
+    "page": {
+      "title": "Benghazi International Oil & Gas Exhibition 2025",
+      "subtitle": "Ali Al Majd Company’s participation in one of the most important international oil and gas events in Libya",
+
+      "day1": {
+        "label": "Day One",
+        "title": "A Strong Opening and International Presence",
+        "desc": "Our participation from the first day of the Benghazi International Oil and Gas Exhibition in Libya enabled us to demonstrate a distinguished presence alongside international companies, reinforcing Ali Al Majd’s position in the sector."
+      },
+
+      "day2": {
+        "label": "Day Two",
+        "title": "Strengthening Partnerships and Establishing Presence",
+        "desc": "Day after day, we continue to prove our presence in Libya through our prestigious international companies, offering world-class quality in industrial materials and petrochemicals, while striving for sustainability and long-term success."
+      },
+
+      "day3": {
+        "label": "Day Three",
+        "title": "Productive Meetings and International Cooperation",
+        "desc": "The third day of our participation witnessed productive meetings with several subsidiaries of the National Oil Corporation and international companies, aimed at strengthening cooperation and exploring partnership opportunities."
+      },
+
+      "award": {
+        "title": "Certificate of Excellence and Recognition",
+        "desc": "Ali Al Majd Company’s journey culminated in receiving the Certificate of Excellence at the International Oil and Gas Exhibition held in Benghazi. This achievement reflects our perseverance and determination to succeed. We extend our gratitude to all our international partners."
+      }
+    }
   }
 }
